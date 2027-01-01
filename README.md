@@ -202,4 +202,11 @@ Features include ordinal traffic level, haversine distance, sin/cos cyclical enc
 
 ## License
 
-This project is released for educational and portfolio purposes.
+Source code is licensed under the [MIT License](LICENSE). Dataset rights are separate.
+
+## Engineering skills and limitations
+
+- Scikit-learn pipelines, ordinal encoding, imputation and histogram gradient boosting.
+- Distance–traffic interaction features, rush-hour indicators and preparation-time ratios.
+- Joblib artifact persistence and FastAPI lifecycle-based model loading.
+- Evaluate temporal and geographic distribution shifts; restrict wildcard CORS before public deployment.
